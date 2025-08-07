@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mileage Madness: Gift Checkpoint</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="notebook-theme">
+        <header>
+            <h1>Mileage Madness: Gift Checkpoint</h1>
+            <p class="from">Issued by: Kitut</p>
+            <p class="instructions">
+                You are receiving this drop because it's August already!!<br>
+                Tick each item below once you’ve unlocked the chaos inside.<br>
+                Some are useful, some are emotional attacks.<br>
+                All are given with care (and a bit of sarcasm hehe)<br>
+                <strong>From: Piqa (no pace, just support)</strong>
+            </p>
+        </header>
+        <main>
+            <ul id="checklist">
+                <li><button class="check-btn" data-code="rebelv4" data-gift="Runner Shoelace Tag" data-note="Just a small lucky charm. This tag will hear every cursed word while you surviving for the kilometres. Wear it, regret nothing. Jaga elok elok tauu.">W1: The Twin Tag</button></li>
+                <li><button class="check-btn" data-code="cinnamon" data-gift="Homemade Carrot Cake" data-note="Cake before run? Wowwwww lain macemmmm. Its not a carb-load, more like sweet-load. But just remember, you eat carrot cake. Run fast. Then repeat. Hahahahahahaha">W2: Carb-load Project (45% only)</button></li>
+                <li><button class="check-btn" data-code="besafe" data-gift="Gel Gamat" data-note="For all your post-run chafing, blisters, and ‘why did I sign up’ moments. Apply this, then run again okehh. This is magic gamat tauu">W3: Temporary Relief</button></li>
+                <li><button class="check-btn" data-code="30kmrun" data-gift="3D Running Route Frame" data-note="This is the path of chaos u chose. Yes, this is the actual route, may your calves survive. Have fun, but keep in mind that there is still time and pace that u need to add on the frame. You decide how u want to décor your time and pace.">W4: Path Zero</button></li>
+            </ul>
+            <button id="wishingBtn" disabled>Wishing Notes</button>
+        </main>
+
+        <div id="modal" class="modal hidden">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2 id="giftName"></h2>
+                <input type="password" id="passwordInput" placeholder="Enter password">
+                <button id="submitPassword">Unlock</button>
+                <p id="noteContent" class="hidden"></p>
+            </div>
+        </div>
+
+        <div id="wishingModal" class="modal hidden">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2>🎉 Wishing Notes</h2>
+                <p>
+                    Woaahhh you made it to the final checkpoint. Congratss Aizat Hilman. You’re as stubborn as I expected. Hehehehe<br><br>
+                    There are people who jog.<br>
+                    There are people who walk.<br>
+                    And then there’s you – dunno how to describe (Panjang sangat nanti)<br><br>
+                    I know it's not like normal running kit but I hope it helps (macam emotional support gitu).<br>
+                    But seriously this kit won’t save you, dia just untuk remind kau yang even though you’re stubborn, annoying, chaotic but you’re loved by people and somehow apa pun yang jadi you’re still running. (go complete your goal!)<br><br>
+                    So now go run the 30KM and make me proud! (but please be safe(: )<br><br>
+                    Happy birthday Aizat!<br>
+                    From your tiny supporter,<br>
+                    Piqa (still not running, but still here)
+                </p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
